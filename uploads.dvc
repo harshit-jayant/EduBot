@@ -1,0 +1,6 @@
+outs:
+- md5: 0428b05eaaf27458313f90cae80361e5.dir
+  size: 1661277180
+  nfiles: 25
+  hash: md5
+  path: uploads

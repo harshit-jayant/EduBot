@@ -1,0 +1,5 @@
+Flask>=3.1,<4
+gunicorn>=23,<24
+pypdf>=5.0,<7
+openpyxl>=3.1,<4
+prometheus-flask-exporter>=0.23,<1
